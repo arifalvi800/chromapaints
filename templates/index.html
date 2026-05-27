@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chroma Paints</title>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:sans-serif}
+body{line-height:1.6}
+
+header{
+  background:#111827;
+  color:#fff;
+  position:sticky;
+  top:0;
+}
+
+.container{width:90%;margin:auto;max-width:1200px}
+
+nav{display:flex;justify-content:space-between;align-items:center;padding:15px 0}
+.logo{font-size:24px;font-weight:bold;color:#f97316}
+
+.nav-links{display:flex;list-style:none}
+.nav-links li{margin-left:20px}
+.nav-links a{color:#fff;text-decoration:none}
+
+.menu{display:none;font-size:24px;cursor:pointer}
+
+.hero{
+  height:90vh;
+  background:linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.6)),url('https://images.unsplash.com/photo-1492724441997-5dc865305da7');
+  background-size:cover;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  color:#fff;
+  text-align:center;
+}
+.hero h1{font-size:45px}
+.btn{background:#f97316;color:#fff;padding:10px 20px;text-decoration:none;border-radius:5px}
+
+.section{padding:60px 0}
+.section h2{text-align:center;margin-bottom:30px}
+
+.grid{display:grid;gap:20px}
+.services{grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+.card{background:#f3f4f6;padding:20px;border-radius:10px;text-align:center}
+.card:hover{transform:translateY(-5px);transition:.3s}
+
+.gallery{grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+.gallery img{width:100%;border-radius:10px}
+
+.contact{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+input,textarea{width:100%;padding:10px;margin:5px 0;border:1px solid #ccc;border-radius:5px}
+
+footer{background:#111827;color:#fff;text-align:center;padding:20px}
+
+@media(max-width:768px){
+  .nav-links{display:none;flex-direction:column;background:#111827;position:absolute;top:60px;right:0;width:200px}
+  .nav-links li{margin:15px 0;text-align:center}
+  .menu{display:block}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="container">
+<nav>
+<div class="logo">Chroma Paints</div>
+<ul class="nav-links" id="nav">
+<li><a href="#">Home</a></li>
+<li><a href="#services">Services</a></li>
+<li><a href="#gallery">Gallery</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+<div class="menu" onclick="toggleMenu()">☰</div>
+</nav>
+</div>
+</header>
+
+<section class="hero">
+<div>
+<h1>Chroma Paints</h1>
+<p>Professional Interior & Exterior Painting</p>
+<br>
+<a href="#contact" class="btn">Get Quote</a>
+</div>
+</section>
+
+<section class="section" id="services">
+<div class="container">
+<h2>Our Services</h2>
+<div class="grid services">
+{% for i in ServiceData%}
+<div class="card"><h3>{{i.heading}}</h3><p>{{i.description}}</p></div>
+{% endfor %}
+</div>
+</div>
+</section>
+
+<section class="section" id="gallery">
+<div class="container">
+<h2>Gallery</h2>
+<div class="grid gallery">
+{% for i in GalleryData %}
+    {% if i.gallery_img %}
+        <img src="{{ i.gallery_img.url }}" width="200">
+    {% endif %}
+{% endfor %}
+</div>
+</div>
+</section>
+
+<section class="section" id="contact">
+<div class="container">
+<h2>Contact Us</h2>
+<div class="grid contact">
+<div class="contact-info">
+  <p><span class="icon">📞</span> +91 6390826000</p>
+  <p><span class="icon">📧</span> chromapaints184@gmail.com</p>
+  <p><span class="icon">📍</span> Ward No.9 Kaiserganj, Bahraich, Uttar Pradesh - 271903</p>
+</div>
+<div>
+<form method="POST">
+    {% csrf_token %}
+    <input type="text" name="name" placeholder="Name" required>
+    <input type="text" name="mobile" placeholder="Mobile" required>
+    <input type="email" name="email" placeholder="Email" required>
+    <textarea name="message" placeholder="Message" required></textarea>
+    <button type="submit" class="btn">Send</button>
+</form>
+</div>
+</div>
+</section>
+
+<footer>
+<p>© 2026 Chroma Paints</p>
+</footer>
+
+<script>
+function toggleMenu(){
+let nav=document.getElementById('nav');
+nav.style.display = nav.style.display === 'flex' ? 'none' : 'flex';
+}
+</script>
+</body>
+</html>
