@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#142c24">
+  <meta name="description" content="Chroma Paints — Articulating Emotions on Walls: Where Science Meets Pure Elegance. Explore Easy Glow, Premium Easy Lite, and White Primer.">
+  <title>Chroma Paints | Home — Colour Your World</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Announcement Strip -->
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <div class="topbar-msg">
+        COLOUR <span class="topbar-dot">•</span> CRAFT <span class="topbar-dot">•</span> CONFIDENCE
+      </div>
+      <a class="topbar-phone" href="tel:6390826000">
+        <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        Customer Care: 6390826000
+      </a>
+    </div>
+  </div>
+
+  <!-- Sticky Navigation -->
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html" aria-label="Chroma Paints home">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span class="brand-text">
+          <span class="brand-name">CHROMA <span>PAINTS</span></span>
+          <span class="brand-sub">Colour Your World</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="index.html" class="active" aria-current="page">Home</a>
+        <a href="about.html">About</a>
+        <a href="products.html">Products</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a class="btn btn-primary btn-sm" href="contact.html">
+          Enquire Now
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M7 7h10v10"/></svg>
+        </a>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobileDrawer">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Slide Drawer -->
+  <div class="drawer-backdrop" id="drawerBackdrop" aria-hidden="true"></div>
+  <aside class="mobile-drawer" id="mobileDrawer" aria-hidden="true" aria-label="Mobile navigation">
+    <div>
+      <div class="drawer-head">
+        <a class="brand" href="index.html">
+          <span class="brand-mark" aria-hidden="true"></span>
+          <span class="brand-text">
+            <span class="brand-name">CHROMA <span>PAINTS</span></span>
+          </span>
+        </a>
+        <button class="drawer-close" id="drawerClose" type="button" aria-label="Close menu">×</button>
+      </div>
+      <nav class="drawer-nav">
+        <a href="index.html">Home <span>01</span></a>
+        <a href="about.html">About <span>02</span></a>
+        <a href="products.html">Products <span>03</span></a>
+        <a href="contact.html">Contact <span>04</span></a>
+      </nav>
+    </div>
+    <div class="drawer-footer">
+      <a class="btn btn-primary" href="https://wa.me/916390826000?text=Hello%20Chroma%20Paints%2C%20I%20would%20like%20to%20make%20an%20enquiry." target="_blank" rel="noopener">Chat on WhatsApp</a>
+      <p class="drawer-meta">Customer care: <strong><a href="tel:6390826000">6390826000</a></strong><br>Kaiserganj, Bahraich, Uttar Pradesh – 271903</p>
+    </div>
+  </aside>
+
+  <main>
+    <!-- ====================================================================
+         HOME HERO SLIDING WINDOW (CAROUSEL)
+         ==================================================================== -->
+    <section class="hero-slider" id="heroSlider" aria-roledescription="carousel" aria-label="Chroma Paints featured highlights" tabindex="0">
+      <button class="slider-arrow prev" id="sliderPrev" type="button" aria-label="Previous slide">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg>
+      </button>
+      <button class="slider-arrow next" id="sliderNext" type="button" aria-label="Next slide">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg>
+      </button>
+
+      <div class="slider-viewport" id="sliderViewport">
+        <div class="slider-track" id="sliderTrack"></div>
+      </div>
+
+      <!-- Slider Dots, Counter & Pause/Play Controls -->
+      <div class="slider-controls">
+        <div class="container slider-controls-inner">
+          <div class="slider-dots-bar" id="sliderDots" role="tablist" aria-label="Choose slide"></div>
+
+          <div class="slider-meta-controls">
+            <span class="slider-counter" id="sliderCounter">01 / 03</span>
+            <button type="button" class="slider-pause-btn" id="sliderPauseBtn" aria-label="Pause slideshow" aria-pressed="false"></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Editorial Marquee Band -->
+    <div class="brand-strip" aria-hidden="true">
+      <div class="strip-track">
+        <div class="strip-group">
+          <span>Articulating Emotions on Walls</span><span class="strip-star">✳</span>
+          <span>Easy Glow Emulsion</span><span class="strip-star">✳</span>
+          <span>Premium Easy Lite</span><span class="strip-star">✳</span>
+          <span>Chroma White Primer</span><span class="strip-star">✳</span>
+          <span>Low VOC &amp; Washable</span><span class="strip-star">✳</span>
+          <span>Weather Resistant Defense</span><span class="strip-star">✳</span>
+        </div>
+        <div class="strip-group">
+          <span>Articulating Emotions on Walls</span><span class="strip-star">✳</span>
+          <span>Easy Glow Emulsion</span><span class="strip-star">✳</span>
+          <span>Premium Easy Lite</span><span class="strip-star">✳</span>
+          <span>Chroma White Primer</span><span class="strip-star">✳</span>
+          <span>Low VOC &amp; Washable</span><span class="strip-star">✳</span>
+          <span>Weather Resistant Defense</span><span class="strip-star">✳</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- ====================================================================
+         FEATURED PRODUCTS PREVIEW
+         ==================================================================== -->
+    <section class="section products-section">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="eyebrow">The Chroma Collection</span>
+            <h2 class="section-heading">Signature finishes<br>for <em>every wall.</em></h2>
+          </div>
+          <div style="display:grid;gap:14px;justify-items:start">
+            <p class="section-lead">
+              Discover our real product lineup — crafted for high coverage, eco-friendly comfort, and dependable surface preparation.
+            </p>
+            <a class="link-arrow" href="products.html">View all products ↗</a>
+          </div>
+        </div>
+
+        <div class="products-grid" id="featuredProductsGrid"></div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         INTERACTIVE COLOUR ATELIER
+         ==================================================================== -->
+    <section class="section studio-section" id="studio">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="eyebrow">Interactive Colour Atelier</span>
+            <h2 class="section-heading">See every shade<br>in <em>changing light.</em></h2>
+          </div>
+          <p class="section-lead">
+            Explore curated mood families across interior and exterior scenes. Toggle daylight, golden hour, or soft evening light and carry saved shades straight to your enquiry.
+          </p>
+        </div>
+
+        <div class="studio-shell reveal">
+          <div class="studio-grid">
+            <div class="studio-visual-col">
+              <div class="studio-toolbar">
+                <div class="segmented" role="tablist" aria-label="Choose room view">
+                  <button type="button" class="scene-tab active" data-scene="interior" role="tab" aria-selected="true">Interior Living</button>
+                  <button type="button" class="scene-tab" data-scene="exterior" role="tab" aria-selected="false">Exterior Villa</button>
+                </div>
+
+                <div class="segmented" role="group" aria-label="Choose lighting mood">
+                  <button type="button" class="light-btn active" data-light="day">Daylight</button>
+                  <button type="button" class="light-btn" data-light="golden">Golden Hour</button>
+                  <button type="button" class="light-btn" data-light="evening">Evening</button>
+                </div>
+              </div>
+
+              <div class="studio-stage" id="studioStage" data-light="day">
+                <div class="studio-scene active" id="sceneInterior">
+                  <svg viewBox="0 0 800 550" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Interactive interior living room wall visualizer">
+                    <defs>
+                      <linearGradient id="intFloor" x1="0%" y1="0%" x2="0%" y2="100%">
+                        <stop offset="0%" stop-color="#e4d6c0"/>
+                        <stop offset="100%" stop-color="#cab598"/>
+                      </linearGradient>
+                      <linearGradient id="sofaBody" x1="0%" y1="0%" x2="0%" y2="100%">
+                        <stop offset="0%" stop-color="#f7f3eb"/>
+                        <stop offset="100%" stop-color="#dfd7c8"/>
+                      </linearGradient>
+                    </defs>
+                    <rect x="0" y="0" width="800" height="412" fill="#B9C7B0" id="intMainWall" class="tintable"/>
+                    <polygon points="0,0 165,42 165,400 0,432" fill="#9EB096" id="intSideWall" class="tintable"/>
+                    <polygon points="0,0 800,0 800,26 165,42" fill="#f9f5ec"/>
+                    <path d="M510,400 L510,162 C510,88 686,88 686,162 L686,400 Z" fill="#A2B399" id="intArchFill" class="tintable"/>
+                    <path d="M524,400 L524,166 C524,104 672,104 672,166 L672,400" fill="none" stroke="#fff" stroke-opacity="0.28" stroke-width="1.5"/>
+                    <polygon points="28,96 124,114 124,296 28,310" fill="#eef5f7" stroke="#f7f3ea" stroke-width="6"/>
+                    <line x1="76" y1="104" x2="76" y2="303" stroke="#f7f3ea" stroke-width="4"/>
+                    <line x1="28" y1="205" x2="124" y2="205" stroke="#f7f3ea" stroke-width="4"/>
+                    <rect x="242" y="102" width="102" height="132" rx="2" fill="#f8f5ee" stroke="#896949" stroke-width="6"/>
+                    <circle cx="293" cy="154" r="24" fill="#d98c64" opacity="0.88"/>
+                    <path d="M262,216 Q293,164 324,216 Z" fill="#1b4033" opacity="0.85"/>
+                    <rect x="366" y="120" width="96" height="114" rx="2" fill="#f8f5ee" stroke="#896949" stroke-width="6"/>
+                    <rect x="382" y="138" width="64" height="78" fill="#e9e2d4"/>
+                    <path d="M382,196 Q414,158 446,196 L446,216 L382,216 Z" fill="#70917e"/>
+                    <polygon points="0,418 165,392 800,392 800,408 165,408 0,436" fill="#F7F3EA" id="intTrimBase" class="tintable"/>
+                    <polygon points="0,436 165,408 800,408 800,550 0,550" fill="url(#intFloor)"/>
+                    <ellipse cx="425" cy="488" rx="260" ry="38" fill="#f3eee3" opacity="0.9"/>
+                    <g>
+                      <rect x="206" y="348" width="276" height="68" rx="18" fill="#e4ddd0"/>
+                      <rect x="190" y="368" width="32" height="74" rx="12" fill="#dfd6c7"/>
+                      <rect x="466" y="368" width="32" height="74" rx="12" fill="#dfd6c7"/>
+                      <rect x="216" y="388" width="128" height="44" rx="10" fill="url(#sofaBody)"/>
+                      <rect x="344" y="388" width="128" height="44" rx="10" fill="url(#sofaBody)"/>
+                      <rect x="208" y="428" width="272" height="22" rx="6" fill="#d8cfc0"/>
+                      <rect x="220" y="448" width="9" height="16" rx="2" fill="#7b5636"/>
+                      <rect x="460" y="448" width="9" height="16" rx="2" fill="#7b5636"/>
+                      <rect x="234" y="356" width="54" height="46" rx="10" transform="rotate(-8 261 379)" fill="#C87A54" id="intAccentVase" class="tintable"/>
+                      <rect x="404" y="362" width="48" height="42" rx="10" transform="rotate(10 428 383)" fill="#2a5142"/>
+                    </g>
+                    <ellipse cx="600" cy="420" rx="48" ry="11" fill="#8b623e"/>
+                    <rect x="594" y="420" width="12" height="46" fill="#6f4c2e"/>
+                    <ellipse cx="600" cy="466" rx="24" ry="6" fill="#6f4c2e"/>
+                    <path d="M582,418 C578,390 590,378 600,378 C610,378 622,390 618,418 Z" fill="#efe7da"/>
+                    <path d="M684,458 L732,458 L724,412 L692,412 Z" fill="#d2c3b0"/>
+                    <path d="M708,412 L708,332" stroke="#53684a" stroke-width="3"/>
+                    <ellipse cx="688" cy="364" rx="22" ry="10" transform="rotate(-26 688 364)" fill="#4f7053"/>
+                    <ellipse cx="728" cy="350" rx="24" ry="10" transform="rotate(22 728 350)" fill="#628365"/>
+                    <ellipse cx="708" cy="326" rx="14" ry="26" fill="#46644a"/>
+                    <ellipse cx="682" cy="390" rx="18" ry="8" transform="rotate(18 682 390)" fill="#6d8d6f"/>
+                    <polygon points="124,114 390,114 550,470 150,470" fill="#fffdf2" opacity="0.16"/>
+                  </svg>
+                </div>
+
+                <div class="studio-scene" id="sceneExterior">
+                  <svg viewBox="0 0 800 550" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Interactive modern villa exterior facade visualizer">
+                    <defs>
+                      <linearGradient id="skyGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+                        <stop offset="0%" stop-color="#cfe2ec"/>
+                        <stop offset="65%" stop-color="#e9eff0"/>
+                        <stop offset="100%" stop-color="#f7f2e8"/>
+                      </linearGradient>
+                      <linearGradient id="glassGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" stop-color="#58747c"/>
+                        <stop offset="50%" stop-color="#354b52"/>
+                        <stop offset="100%" stop-color="#27393f"/>
+                      </linearGradient>
+                    </defs>
+                    <rect width="800" height="550" fill="url(#skyGrad)"/>
+                    <circle cx="672" cy="96" r="46" fill="#fff8df" opacity="0.72"/>
+                    <ellipse cx="105" cy="382" rx="95" ry="70" fill="#779179"/>
+                    <ellipse cx="705" cy="378" rx="105" ry="76" fill="#6f8a71"/>
+                    <rect x="148" y="198" width="470" height="236" fill="#B9C7B0" id="extMainFacade" class="tintable"/>
+                    <rect x="148" y="198" width="128" height="236" fill="#9EB096" id="extSideFacade" class="tintable"/>
+                    <rect x="242" y="114" width="414" height="106" fill="#A2B399" id="extUpperBand" class="tintable"/>
+                    <rect x="234" y="106" width="430" height="14" rx="2" fill="#F7F3EA" id="extTrim" class="tintable"/>
+                    <rect x="138" y="194" width="120" height="10" rx="2" fill="#F7F3EA"/>
+                    <rect x="278" y="138" width="166" height="62" rx="2" fill="url(#glassGrad)" stroke="#f7f3ea" stroke-width="5"/>
+                    <line x1="361" y1="138" x2="361" y2="200" stroke="#f7f3ea" stroke-width="3"/>
+                    <rect x="492" y="138" width="132" height="62" rx="2" fill="url(#glassGrad)" stroke="#f7f3ea" stroke-width="5"/>
+                    <rect x="306" y="266" width="196" height="168" rx="2" fill="url(#glassGrad)" stroke="#f7f3ea" stroke-width="6"/>
+                    <line x1="404" y1="266" x2="404" y2="434" stroke="#f7f3ea" stroke-width="4"/>
+                    <rect x="530" y="274" width="58" height="160" fill="#8b5d3b" stroke="#f7f3ea" stroke-width="4"/>
+                    <line x1="576" y1="336" x2="576" y2="378" stroke="#e8c882" stroke-width="3.5" stroke-linecap="round"/>
+                    <rect x="514" y="302" width="8" height="22" rx="2" fill="#23332d"/>
+                    <polygon points="518,324 504,358 532,358" fill="#ffe5a3" opacity="0.4"/>
+                    <rect x="0" y="432" width="800" height="118" fill="#8ea383"/>
+                    <polygon points="310,432 590,432 690,550 240,550" fill="#ded7c9"/>
+                    <line x1="274" y1="472" x2="634" y2="472" stroke="#c7bfb0" stroke-width="2"/>
+                    <line x1="256" y1="510" x2="660" y2="510" stroke="#c7bfb0" stroke-width="2"/>
+                    <rect x="0" y="392" width="210" height="44" fill="#F7F3EA" id="extBoundaryWall" class="tintable"/>
+                    <rect x="618" y="392" width="182" height="44" fill="#F7F3EA"/>
+                    <rect x="0" y="388" width="214" height="6" fill="#d9d1c2"/>
+                    <rect x="614" y="388" width="186" height="6" fill="#d9d1c2"/>
+                    <ellipse cx="90" cy="442" rx="68" ry="26" fill="#3a5a44"/>
+                    <ellipse cx="164" cy="450" rx="44" ry="20" fill="#4f7056"/>
+                    <ellipse cx="720" cy="442" rx="70" ry="28" fill="#3a5a44"/>
+                    <ellipse cx="648" cy="452" rx="42" ry="18" fill="#4f7056"/>
+                  </svg>
+                </div>
+
+                <div class="light-overlay" aria-hidden="true"></div>
+                <span class="stage-disclaimer">Illustrative preview • Confirm final shade cards with Chroma Paints</span>
+              </div>
+
+              <div class="active-shade-bar">
+                <div class="active-chip" id="activeSwatchChip" style="background:#B9C7B0"></div>
+                <div class="active-shade-info">
+                  <small id="activeShadeCode">CP-101</small>
+                  <div class="active-shade-title-row">
+                    <h3 id="activeShadeName">Quiet Sage</h3>
+                    <span class="hex-tag" id="activeShadeHex">#B9C7B0</span>
+                  </div>
+                  <p id="activeShadeMood">Calm mineral sage that softens daylight in living rooms and sunlit bedrooms.</p>
+                </div>
+                <div class="active-shade-actions">
+                  <button type="button" class="btn btn-primary btn-sm" id="saveShadeBtn">+ Save to palette</button>
+                  <button type="button" class="btn btn-secondary btn-sm" id="copyHexBtn">Copy code</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="studio-controls-col">
+              <div>
+                <div class="pairing-label">Choose Mood Collection</div>
+                <div class="palette-tabs" id="paletteTabs" role="tablist" aria-label="Colour collections"></div>
+              </div>
+
+              <div class="swatch-grid" id="swatchGrid"></div>
+
+              <div class="pairing-box">
+                <div class="pairing-label">Suggested Pairings</div>
+                <div class="pairing-row">
+                  <div class="pairing-item">
+                    <span class="pairing-dot" id="pairTrimChip" style="background:#F7F3EA"></span>
+                    <div>
+                      <small>Trim &amp; Ceiling</small>
+                      <strong id="pairTrimName">Warm Chalk</strong>
+                    </div>
+                  </div>
+                  <div class="pairing-item">
+                    <span class="pairing-dot" id="pairAccentChip" style="background:#C87A54"></span>
+                    <div>
+                      <small>Accent Touch</small>
+                      <strong id="pairAccentName">Kiln Clay</strong>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="saved-tray">
+            <div class="saved-tray-left">
+              <span class="saved-badge">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+                <span id="savedCountBadge">1 / 4 saved</span>
+              </span>
+              <div class="saved-pills" id="savedPaletteList"></div>
+            </div>
+            <div class="saved-tray-actions">
+              <button type="button" class="btn btn-ghost-light btn-sm" id="clearPaletteBtn">Clear</button>
+              <button type="button" class="btn btn-accent btn-sm" id="enquireWithPaletteBtn">Enquire with shades ↗</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         CTA BANNER
+         ==================================================================== -->
+    <section class="cta-banner-section">
+      <div class="container">
+        <div class="cta-banner reveal">
+          <div>
+            <span class="eyebrow eyebrow-light">Chroma Paints • Kaiserganj, Bahraich</span>
+            <h2>Articulating emotions<br>on <em>your walls.</em></h2>
+            <p>Learn about our philosophy and 3-layer wall system, or reach out directly for shade guidance and product availability.</p>
+          </div>
+          <div class="cta-banner-actions">
+            <a class="btn btn-accent btn-lg" href="about.html">About Chroma Paints</a>
+            <a class="btn btn-ghost-light btn-lg" href="contact.html">Contact Us ↗</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a class="brand brand-light" href="index.html" aria-label="Chroma Paints home">
+            <span class="brand-mark" aria-hidden="true"></span>
+            <span class="brand-text">
+              <span class="brand-name">CHROMA <span>PAINTS</span></span>
+              <span class="brand-sub">Colour Your World</span>
+            </span>
+          </a>
+          <p class="footer-tagline">
+            Articulating Emotions on Walls: Where Science Meets Pure Elegance.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Pages</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="products.html">Products</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Products</h4>
+          <ul id="footerProductsList">
+            <li><a href="products.html#easy-glow">Chroma Easy Glow</a></li>
+            <li><a href="products.html#premium-easy-lite">Premium Easy Lite</a></li>
+            <li><a href="products.html#white-primer">White Primer</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Connect</h4>
+          <ul>
+            <li><a href="tel:6390826000">Phone: 6390826000</a></li>
+            <li><a href="https://wa.me/916390826000" target="_blank" rel="noopener">WhatsApp Enquiry</a></li>
+            <li>Huzurpur Road, Kaiserganj, Bahraich, UP – 271903</li>
+            <li><a href="admin.html" style="opacity:0.75">Admin Panel</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© <span id="currentYear"></span> Chroma Paints. All rights reserved.</span>
+        <span>Colour • Craft • Confidence</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Button -->
+  <a class="wa-fab" href="https://wa.me/916390826000?text=Hello%20Chroma%20Paints%2C%20I%20would%20like%20to%20make%20an%20enquiry." target="_blank" rel="noopener" aria-label="Chat with Chroma Paints on WhatsApp">
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.47 0 .1 5.36.1 11.95c0 2.11.55 4.17 1.6 5.98L0 24l6.25-1.64a11.92 11.92 0 0 0 5.81 1.48h.01c6.59 0 11.95-5.36 11.95-11.95 0-3.19-1.24-6.19-3.5-8.41ZM12.06 21.82h-.01a9.87 9.87 0 0 1-5.04-1.38l-.36-.21-3.71.97.99-3.62-.24-.37a9.84 9.84 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.89-9.88 2.64 0 5.12 1.03 6.98 2.9a9.82 9.82 0 0 1 2.89 6.98c0 5.45-4.44 9.87-9.88 9.87Zm5.42-7.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.08.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35Z"/>
+    </svg>
+  </a>
+
+  <!-- Product Quick-View Modal -->
+  <div class="modal-overlay" id="productModal" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Product details">
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" id="modalClose" aria-label="Close product details">×</button>
+      <div id="modalContent"></div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="data/products-data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
