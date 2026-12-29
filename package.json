@@ -1,0 +1,14 @@
+{
+  "name": "chroma-paints-backend",
+  "version": "1.0.0",
+  "description": "Zero-dependency Node.js REST API backend and static server for Chroma Paints",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "start:no-browser": "node server.js --no-browser",
+    "dev": "node --watch server.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

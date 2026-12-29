@@ -1,6 +1,6 @@
 /* ==========================================================================
    Chroma Paints — Admin Panel Controller (Dual Mode)
-   - Backend Mode: talks to server.ps1 REST API (/api/*) when running
+   - Backend Mode: talks to Node.js server.js REST API (/api/*) when running
    - Direct/Local Mode: works immediately via file:// or static hosting with
      password protection (salted SHA-256) and localStorage sync across pages.
    ========================================================================== */

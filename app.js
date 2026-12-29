@@ -1272,7 +1272,7 @@
         )
         .join("");
     } else {
-      shadesEl.innerHTML = `<span class="saved-empty">No shades shortlisted yet — explore the Colour Atelier on Home.</span>`;
+      shadesEl.innerHTML = `<span class="saved-empty">Open to recommendations — ask us for matching shade cards.</span>`;
     }
   }
 
